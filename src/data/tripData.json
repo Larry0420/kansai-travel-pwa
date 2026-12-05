@@ -1,0 +1,1350 @@
+{
+  "meta": {
+    "title": "關西自由行離線指南 2026",
+    "dateRange": "2026/11/30 (一) – 12/5 (六)｜12/6 凌晨抵港",
+    "travellers": "1 位成人（香港出發）",
+    "baseCurrency": "HKD",
+    "localCurrency": "JPY",
+    "defaultExchangeRate": 0.05,
+    "simStatus": "已購買日本 SIM 卡（出發前確認啟用說明）",
+    "lastUpdated": "2026-12-05"
+  },
+  "flights": [
+    {
+      "id": "flight-uo862",
+      "airline": "HK Express (香港快運)",
+      "apiSource": "HK Express API / 官網訂單",
+      "flightNumber": "UO862",
+      "direction": "outbound",
+      "departAirport": "香港國際機場 (HKG)",
+      "departTerminal": "T2",
+      "departTime": "2026-11-30 15:45",
+      "departTimezone": "HKT",
+      "arriveAirport": "關西國際機場 (KIX)",
+      "arriveTerminal": "T1",
+      "arriveTime": "2026-11-30 20:20",
+      "arriveTimezone": "JST",
+      "displayPriceHkd": 370,
+      "actualPaidHkd": null,
+      "pnrCode": "",
+      "ticketNumber": "",
+      "baggageAllowance": "待核對結帳行李額",
+      "seat": "未指定",
+      "status": "quote",
+      "notes": [
+        "建議香港時間 12:45 抵達 HKG T2 辦理登機。",
+        "截圖顯示價 HK$370 未計燃油附加費、機場稅及寄艙行李，請以付款頁總額取代。",
+        "抵達 KIX 後若趕及 23:20 南海空港急行較佳；平日尾班車為 23:55（翌日 00:36 到新今宮）。"
+      ]
+    },
+    {
+      "id": "flight-uo863",
+      "airline": "HK Express (香港快運)",
+      "apiSource": "HK Express API / 官網訂單",
+      "flightNumber": "UO863",
+      "direction": "return",
+      "departAirport": "關西國際機場 (KIX)",
+      "departTerminal": "T1",
+      "departTime": "2026-12-05 21:15",
+      "departTimezone": "JST",
+      "arriveAirport": "香港國際機場 (HKG)",
+      "arriveTerminal": "T1",
+      "arriveTime": "2026-12-06 00:55",
+      "arriveTimezone": "HKT",
+      "displayPriceHkd": 720,
+      "actualPaidHkd": null,
+      "pnrCode": "",
+      "ticketNumber": "",
+      "baggageAllowance": "待核對結帳行李額",
+      "seat": "未指定",
+      "status": "quote",
+      "notes": [
+        "12/5 為星期六，請按周六班次於 16:15–17:00 由南海新今宮出發，目標 18:15 前抵達 KIX T1。",
+        "截圖顯示價 HK$720，請以付款頁連稅及行李實付價取代。",
+        "12/6 凌晨 00:55 抵港，記得預早安排通宵機場巴士或預留的士開支返屋企。"
+      ]
+    }
+  ],
+  "hotel": {
+    "id": "hotel-arashi-003",
+    "name": "Hotel Arashi Nambaminami No.003",
+    "nameJp": "ホテル嵐 難波南 No.003",
+    "sourcePlatform": "Airbnb / 訂房平台 API",
+    "listingId": "1503359718888878626",
+    "confirmationCode": "",
+    "checkInDate": "2026-11-30",
+    "checkOutDate": "2026-12-05",
+    "nights": 5,
+    "guests": 1,
+    "roomSpec": "約 27 平方米・兩張單人床（最多 2 人）・乾濕分離衛浴",
+    "addressDisplay": "大阪市西成區北開 1-3-18（1-3-18 Kitabiraki, Nishinari-ku, Osaka）",
+    "addressDiscrepancyNote": "酒店圖示地址為「北開 1-3-18」，訂房平台則列「1-3-20」。導航請直接用訂單定位及完整酒店名稱，切勿只輸入門牌。",
+    "lat": 34.6520,
+    "lng": 135.4906,
+    "contactPhone": "",
+    "displayPriceHkd": 1310,
+    "actualPaidHkd": null,
+    "status": "quote",
+    "lateCheckInConfirmed": false,
+    "luggageStorageConfirmed": false,
+    "amenities": [
+      "24 小時前台（平台列入住至 23:59，過午夜到必須事先確認保留房間）",
+      "全室高速 Wi-Fi・電視・空調",
+      "廚房・煮食用具・微波爐・電熱水壺・雪櫃・洗衣機",
+      "乾濕分離浴缸・溫水洗淨便座（Washlet）・陽台",
+      "日本 POLA 沐浴用品・風筒・對面即有 Lawson 羅森便利店"
+    ],
+    "stationAccess": [
+      {
+        "station": "JR 今宮站（Imamiya）",
+        "exit": "西出口（West Exit）",
+        "walkTime": "步行約 3 分鐘",
+        "distance": "約 350 米",
+        "useCase": "平日市內及往京都／梅田主線首選，最近酒店",
+        "mapAsset": "/assets/maps/imamiya-west-to-hotel.png"
+      },
+      {
+        "station": "Osaka Metro 大國町站（Daikokucho）",
+        "exit": "5 號出口（御堂筋線 M21）",
+        "walkTime": "步行約 10 分鐘（的士約 4 分鐘）",
+        "distance": "約 700 米",
+        "useCase": "直達難波（1 站 2 分鐘）、心齋橋、梅田、天王寺",
+        "mapAsset": "/assets/maps/daikokucho-to-hotel.png",
+        "warning": "酒店舊圖標示 M20，實際御堂筋線大國町站號為 M21。"
+      },
+      {
+        "station": "南海／JR 新今宮站（Shin-Imamiya NK03）",
+        "exit": "出站直接步行",
+        "walkTime": "步行約 12 分鐘",
+        "distance": "約 800 米",
+        "useCase": "往返關西機場（南海空港急行約 45 分鐘）及往和歌山首選",
+        "mapAsset": "/assets/maps/kix-to-hotel-routes.png",
+        "warning": "注意分清「JR 今宮西口」（平日）同「南海新今宮」（機場及和歌山），兩個站唔好撈亂！"
+      }
+    ]
+  },
+  "pointsOfInterest": [
+    {
+      "id": "poi-kix",
+      "name": "關西國際機場 (KIX T1)",
+      "nameEn": "Kansai International Airport",
+      "lat": 34.4320,
+      "lng": 135.2304,
+      "category": "flight",
+      "description": "UO862 (20:20) 抵達及 UO863 (21:15) 回程起飛航廈。",
+      "exitHint": "經天橋往南海電鐵站搭空港急行往新今宮"
+    },
+    {
+      "id": "poi-hotel",
+      "name": "Hotel Arashi Nambaminami No.003",
+      "nameEn": "Hotel Arashi Nambaminami No.003",
+      "lat": 34.6520,
+      "lng": 135.4906,
+      "category": "hotel",
+      "description": "5 晚住宿基地（大阪市西成區北開 1-3-18 / 1-3-20），對面有 Lawson 便利店。",
+      "exitHint": "日常用 JR 今宮西口（350m / 3 分鐘）"
+    },
+    {
+      "id": "poi-imamiya",
+      "name": "JR 今宮站（西出口）",
+      "nameEn": "JR Imamiya Station",
+      "lat": 34.6542,
+      "lng": 135.4932,
+      "category": "station",
+      "description": "距離酒店最近車站，步行約 3 分鐘（350 米）。可乘 JR 大阪環狀線或大和路線。",
+      "exitHint": "務必由【西出口】出站"
+    },
+    {
+      "id": "poi-daikokucho",
+      "name": "地鐵大國町站 (M21 5號出口)",
+      "nameEn": "Daikokucho Station",
+      "lat": 34.6558,
+      "lng": 135.4979,
+      "category": "station",
+      "description": "御堂筋線／四橋線轉乘站，1 站即達難波。步行至酒店約 10 分鐘（700 米）。",
+      "exitHint": "由 5 號出口沿國道 26 號南行轉入"
+    },
+    {
+      "id": "poi-shin-imamiya",
+      "name": "南海／JR 新今宮站 (NK03)",
+      "nameEn": "Shin-Imamiya Station",
+      "lat": 34.6501,
+      "lng": 135.5008,
+      "category": "station",
+      "description": "關西機場南海空港急行直達（45 分鐘），亦係往和歌山起點。步行至酒店約 12 分鐘（800 米）。",
+      "exitHint": "尾班 23:55 抵站（00:36）後直行回酒店，勿等轉乘"
+    },
+    {
+      "id": "poi-osaka-umeda",
+      "name": "JR 大阪站／阪急大阪梅田站",
+      "nameEn": "Osaka / Hankyu Umeda",
+      "lat": 34.7038,
+      "lng": 135.4970,
+      "category": "station",
+      "description": "往京都及神戶六甲嘅主要轉乘樞紐，回程可順路食「はなだこ」蔥花章魚燒。",
+      "exitHint": "JR 大阪站出站步行往阪急大阪梅田站轉神戶線"
+    },
+    {
+      "id": "poi-kyoto-station",
+      "name": "JR 京都站",
+      "nameEn": "Kyoto Station",
+      "lat": 34.9858,
+      "lng": 135.7588,
+      "category": "station",
+      "description": "京都一日遊落車點，再轉乘巴士或的士前往清水寺。",
+      "exitHint": "中央口或烏丸口轉巴士/的士"
+    },
+    {
+      "id": "poi-kiyomizu",
+      "name": "清水寺・三年坂・二年坂",
+      "nameEn": "Kiyomizu-dera",
+      "lat": 34.9949,
+      "lng": 135.7850,
+      "category": "sightseeing",
+      "description": "早上 06:00 已開門，成人門票參考 ¥500。沿三年坂、二年坂步行落東山。",
+      "exitHint": "可試生八橋小食（¥350–650）"
+    },
+    {
+      "id": "poi-gion",
+      "name": "祇園・八坂神社",
+      "nameEn": "Gion & Yasaka Shrine",
+      "lat": 35.0037,
+      "lng": 135.7785,
+      "category": "food",
+      "description": "午餐搵「にしんそば」（鯡魚蕎麥麵 ¥1,000–1,500）或烏冬；留意名店 Hisago 已結業。",
+      "exitHint": "抹茶雪糕同生八橋二選一即可"
+    },
+    {
+      "id": "poi-kawaramachi",
+      "name": "鴨川・阪急京都河原町站",
+      "nameEn": "Kawaramachi",
+      "lat": 35.0038,
+      "lng": 135.7693,
+      "category": "station",
+      "description": "傍晚沿鴨川散步後，由京都河原町站直接搭阪急電鐵返大阪梅田。",
+      "exitHint": "順路可接錦市場及寺町商店街"
+    },
+    {
+      "id": "poi-nishiki",
+      "name": "錦市場・寺町商店街（雨天後備）",
+      "nameEn": "Nishiki Market",
+      "lat": 35.0050,
+      "lng": 135.7649,
+      "category": "shopping",
+      "description": "有蓋商店街，若京都落大雨就縮短東山戶外段，改行錦市場與寺町。",
+      "exitHint": "步行可達阪急烏丸／京都河原町站"
+    },
+    {
+      "id": "poi-hankyu-rokko",
+      "name": "阪急六甲站",
+      "nameEn": "Hankyu Rokko Station",
+      "lat": 34.7197,
+      "lng": 135.2344,
+      "category": "station",
+      "description": "揀有停六甲嘅阪急列車；落車後往南側轉乘神戶市巴士 16 號（約 14 分鐘）。",
+      "exitHint": "南側巴士站乘 16 號往總站「六甲 Cable 下」"
+    },
+    {
+      "id": "poi-rokko-cable-shita",
+      "name": "六甲 Cable 下站",
+      "nameEn": "Rokko Cable Shita",
+      "lat": 34.7483,
+      "lng": 135.2328,
+      "category": "transit",
+      "description": "購買成人來回票 ¥1,550（單程 ¥800）。沿斜坡鐵軌上山約 10 分鐘。",
+      "exitHint": "上山前先喺山下／大阪買好飯糰、三文治及熱飲"
+    },
+    {
+      "id": "poi-rokko-sanjo",
+      "name": "六甲山上站（海拔 737m）",
+      "nameEn": "Rokko Sanjo Station",
+      "lat": 34.7601,
+      "lng": 135.2422,
+      "category": "sightseeing",
+      "description": "六甲 Cable 終點（非六甲山最高峰），附近散步睇景，目標 15:30 前返抵候車原路落山。",
+      "exitHint": "山上風大比市區凍約 5°C（0–7°C），必須穿防風保暖外套、冷帽、手套"
+    },
+    {
+      "id": "poi-rokko-garden",
+      "name": "六甲 Garden Terrace（天晴加選）",
+      "nameEn": "Rokko Garden Terrace",
+      "lat": 34.7652,
+      "lng": 135.2470,
+      "category": "sightseeing",
+      "description": "能見度清晰先搭山上巴士 1 號前往；確定搭巴士先比較 ¥2,300 東六甲一日套票。",
+      "exitHint": "大霧時省略此段，或與 12/4 大阪日對調"
+    },
+    {
+      "id": "poi-shinsekai",
+      "name": "新世界・串炸達摩",
+      "nameEn": "Shinsekai Daruma",
+      "lat": 34.6522,
+      "lng": 135.5063,
+      "category": "food",
+      "description": "晚餐推薦 Janjan 套餐（9 串＋味噌燉牛筋參考 ¥1,760），近新今宮步行可回酒店。",
+      "exitHint": "距離酒店步程約 15 分鐘"
+    },
+    {
+      "id": "poi-kurama",
+      "name": "鞍馬站・鞍馬寺（替代路線）",
+      "nameEn": "Kurama Station",
+      "lat": 35.1112,
+      "lng": 135.7717,
+      "category": "sightseeing",
+      "description": "早期規劃之「鞍馬至貴船森林健行」起點：由出町柳搭叡山電車「KIRARA」觀景列車前往。",
+      "exitHint": "可搭一小段鞍馬寺登山纜車至多寶塔站"
+    },
+    {
+      "id": "poi-kibune",
+      "name": "木之根道・貴船神社（替代路線）",
+      "nameEn": "Kifune Shrine",
+      "lat": 35.1216,
+      "lng": 135.7630,
+      "category": "sightseeing",
+      "description": "全程約 3.9 公里山徑、需 2–3 小時（有樓梯及外露樹根），落山至貴船口站搭車。",
+      "exitHint": "遇大雨、結冰或封山切勿穿越"
+    },
+    {
+      "id": "poi-wakayamashi",
+      "name": "南海和歌山市站",
+      "nameEn": "Wakayamashi Station",
+      "lat": 34.2361,
+      "lng": 135.1667,
+      "category": "station",
+      "description": "由新今宮搭南海本線直達。注意「南海和歌山市站」與「JR 和歌山站」為兩個不同車站！",
+      "exitHint": "步行約 10–15 分鐘往和歌山城"
+    },
+    {
+      "id": "poi-wakayama-castle",
+      "name": "和歌山城一帶",
+      "nameEn": "Wakayama Castle",
+      "lat": 34.2276,
+      "lng": 135.1715,
+      "category": "sightseeing",
+      "description": "輕鬆城景散步與午餐日，唔硬塞黑潮市場趕景點。",
+      "exitHint": "城公園周邊散步"
+    },
+    {
+      "id": "poi-jr-wakayama-kishi",
+      "name": "貴志站／JR 和歌山（貓電車替代）",
+      "nameEn": "Kishi Station (Kishigawa Line)",
+      "lat": 34.2094,
+      "lng": 135.3125,
+      "category": "transit",
+      "description": "貴志川線鄉郊鐵路（全線 14.3 km，單程約 30 分鐘），需經 JR 和歌山站轉乘。",
+      "exitHint": "貓主題車需睇當日車輛運用，非每班都有"
+    },
+    {
+      "id": "poi-kuromon",
+      "name": "黑門市場",
+      "nameEn": "Kuromon Market",
+      "lat": 34.6653,
+      "lng": 135.5067,
+      "category": "food",
+      "description": "先睇清楚標價試一樣小食即可，唔好靠逐檔買餸湊成午餐。",
+      "exitHint": "早上約 09:30 到訪"
+    },
+    {
+      "id": "poi-dotonbori",
+      "name": "難波・道頓堀・心齋橋",
+      "nameEn": "Namba & Dotonbori",
+      "lat": 34.6687,
+      "lng": 135.5013,
+      "category": "shopping",
+      "description": "難波平食午餐（牛丼／咖喱飯／餃子炒飯 ¥600–1,000）＋章魚燒小食＋逛街買手信。",
+      "exitHint": "留意 JR 難波同地鐵難波唔係同一個落車點"
+    },
+    {
+      "id": "poi-sumiyoshi",
+      "name": "住吉大社（阪堺電車替代）",
+      "nameEn": "Sumiyoshi Taisha",
+      "lat": 34.6126,
+      "lng": 135.4929,
+      "category": "sightseeing",
+      "description": "由天王寺站前搭大阪僅存街車「阪堺電車上町線」往住吉一帶，欣賞住宅街日常風景。",
+      "exitHint": "唔使再追到堺市，玩到住吉即夠"
+    }
+  ],
+  "days": [
+    {
+      "dayNumber": 1,
+      "date": "2026-11-30",
+      "displayDate": "11/30（一）",
+      "title": "抵達大阪・深夜入城",
+      "region": "香港 → 關西機場 → 新今宮",
+      "themeColor": "#1B365D",
+      "weatherSummary": "大阪夜間約 5–8°C，乾燥微涼",
+      "defaultRouteCoordinates": [
+        [34.4320, 135.2304],
+        [34.6501, 135.5008],
+        [34.6520, 135.4906]
+      ],
+      "defaultEvents": [
+        {
+          "id": "d1-e1",
+          "timeWindow": "12:45–15:45",
+          "timezone": "HKT",
+          "title": "香港機場集合及起飛 (UO862)",
+          "category": "flight",
+          "locationName": "香港國際機場 T2 → 關西機場 T1",
+          "locationId": "poi-kix",
+          "lat": 34.4320,
+          "lng": 135.2304,
+          "summary": "建議 12:45 到達 HKG T2，乘搭 HK Express UO862 於 15:45 起飛（20:20 JST 抵 KIX T1）。",
+          "tips": [
+            "出發前先截圖 Visit Japan Web QR Code、酒店定位及「新今宮站 → 酒店」步行圖。",
+            "機上如未食晚餐，預備少量麵包或到大阪便利店購買。"
+          ],
+          "bookingRefId": "flight-uo862"
+        },
+        {
+          "id": "d1-e2",
+          "timeWindow": "20:20–23:00",
+          "timezone": "JST",
+          "title": "入境關西機場・啟用 SIM・搭南海空港急行",
+          "category": "transit",
+          "locationName": "KIX T1 → 南海新今宮站 (NK03)",
+          "locationId": "poi-shin-imamiya",
+          "lat": 34.6501,
+          "lng": 135.5008,
+          "summary": "過關取行李並測試預購日本 SIM 卡，搭下一班南海空港急行到新今宮（約 45 分鐘），唔使加錢搭 Rapi:t 指定席。",
+          "transitDetail": "平日晚班參考：23:06（23:50 到）優先／23:20（00:02 到）後備／尾班 23:55（翌日 00:36 到新今宮）。",
+          "estimatedCostJpy": "¥970（單程空港急行）",
+          "warning": "若搭中 23:55 尾班車，落車後直接步行去酒店，切勿搏尾班地鐵或 JR！",
+          "offlineMapAsset": "/assets/maps/kix-to-hotel-routes.png"
+        },
+        {
+          "id": "d1-e3",
+          "timeWindow": "23:00–00:55",
+          "timezone": "JST",
+          "title": "步行入住 Hotel Arashi Nambaminami No.003",
+          "category": "hotel",
+          "locationName": "Hotel Arashi Nambaminami No.003",
+          "locationId": "poi-hotel",
+          "lat": 34.6520,
+          "lng": 135.4906,
+          "summary": "由南海新今宮站步行約 12 分鐘（800 米）抵達酒店辦理入住。",
+          "foodNotes": "酒店對面即有 Lawson 便利店，夜深到埗可買便當或飯糰加湯（預 ¥500–900），唔好為追餐廳而繞路。",
+          "warning": "23:00 只係規劃目標；雖然前台 24 小時有人，但平台列入住時間到 23:59，出發前務必確認過午夜仍保留房間。",
+          "bookingRefId": "hotel-arashi-003",
+          "offlineMapAsset": "/assets/maps/imamiya-west-to-hotel.png"
+        }
+      ]
+    },
+    {
+      "dayNumber": 2,
+      "date": "2026-12-01",
+      "displayDate": "12/1（二）",
+      "title": "京都東山經典散步",
+      "region": "大阪 → 京都東山・祇園・河原町",
+      "themeColor": "#2A6F4E",
+      "weatherSummary": "京都約 3–12°C，盆地早晚較寒，建議加頸巾並帶輕便摺傘",
+      "defaultRouteCoordinates": [
+        [34.6542, 135.4932],
+        [34.7038, 135.4970],
+        [34.9858, 135.7588],
+        [34.9949, 135.7850],
+        [34.9977, 135.7808],
+        [35.0037, 135.7785],
+        [35.0038, 135.7693]
+      ],
+      "defaultEvents": [
+        {
+          "id": "d2-e1",
+          "timeWindow": "07:45–09:30",
+          "timezone": "JST",
+          "title": "JR 今宮出發往京都・轉車上清水寺",
+          "category": "transit",
+          "locationName": "JR 今宮（西出口）→ 大阪站 → 京都站",
+          "locationId": "poi-kyoto-station",
+          "lat": 34.9858,
+          "lng": 135.7588,
+          "summary": "酒店行 3 分鐘到 JR 今宮站，搭 JR 到大阪站轉京都線往京都站，再轉市巴士或的士上清水寺。",
+          "estimatedCostJpy": "交通約 ¥1,400–1,800（全日來回連市內）",
+          "offlineMapAsset": "/assets/maps/imamiya-west-to-hotel.png"
+        },
+        {
+          "id": "d2-e2",
+          "timeWindow": "09:30–11:30",
+          "timezone": "JST",
+          "title": "清水寺・三年坂・二年坂",
+          "category": "sightseeing",
+          "locationName": "清水寺・三年坂・二年坂",
+          "locationId": "poi-kiyomizu",
+          "lat": 34.9949,
+          "lng": 135.7850,
+          "summary": "清水寺早上 06:00 已開門，成人門票參考 ¥500。參觀後順斜坡行三年坂、二年坂。",
+          "foodNotes": "小食：三年坂／二年坂試生八橋，或留待祇園食抹茶雪糕（二選一，預 ¥350–650）。",
+          "estimatedCostJpy": "入場 ¥500 + 小食 ¥350–650"
+        },
+        {
+          "id": "d2-e3",
+          "timeWindow": "11:30–14:30",
+          "timezone": "JST",
+          "title": "祇園午餐・八坂神社",
+          "category": "food",
+          "locationName": "祇園・八坂神社",
+          "locationId": "poi-gion",
+          "lat": 35.0037,
+          "lng": 135.7785,
+          "summary": "喺祇園搵蕎麥麵店食京都特色「にしんそば」（甜鹹煮鯡魚配熱蕎麥麵），飯後行八坂神社。",
+          "foodNotes": "鯡魚蕎麥麵預 ¥1,000–1,500，想再平可點普通烏冬。注意：原本出名嘅親子丼店 Hisago 已被 Tabelog 標為結業，唔好專程去。",
+          "estimatedCostJpy": "¥1,000–1,500"
+        },
+        {
+          "id": "d2-e4",
+          "timeWindow": "14:30–19:30",
+          "timezone": "JST",
+          "title": "鴨川散步・河原町搭阪急返大阪晚餐",
+          "category": "food",
+          "locationName": "鴨川・京都河原町 → 大阪梅田",
+          "locationId": "poi-kawaramachi",
+          "lat": 35.0038,
+          "lng": 135.7693,
+          "summary": "沿鴨川／河原町輕鬆散步，傍晚由京都河原町搭阪急電鐵返大阪梅田，再轉 JR 回今宮酒店。",
+          "foodNotes": "晚餐返大阪食「大阪王將」：煎餃 6 隻＋五目炒飯（參考菜單 ¥310 + ¥690 ≈ ¥1,000）。",
+          "tips": [
+            "今晚記得睇實 12/2 六甲山天氣預報及能見度，大霧就同 12/4 大阪日對調。"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "id": "d2-alt-rain",
+          "label": "大雨室內備案：錦市場・寺町商店街",
+          "badge": "雨天備案",
+          "description": "如京都落大雨，縮短清水寺及東山戶外步行，直接轉入有蓋嘅錦市場與寺町・新京極商店街。",
+          "routeCoordinates": [
+            [34.9858, 135.7588],
+            [35.0050, 135.7649],
+            [35.0038, 135.7693]
+          ],
+          "events": [
+            {
+              "id": "d2-r1",
+              "timeWindow": "08:00–10:00",
+              "timezone": "JST",
+              "title": "JR 今宮 → 京都站 → 地下鐵往四條／烏丸",
+              "category": "transit",
+              "locationName": "JR 京都站 → 四條烏丸",
+              "locationId": "poi-kyoto-station",
+              "lat": 34.9858,
+              "lng": 135.7588,
+              "summary": "避開戶外雨勢，經京都站轉地下鐵烏丸線至四條站，全程多數有蓋通行。"
+            },
+            {
+              "id": "d2-r2",
+              "timeWindow": "10:00–15:30",
+              "timezone": "JST",
+              "title": "錦市場・寺町・新京極有蓋商店街",
+              "category": "shopping",
+              "locationName": "錦市場・寺町商店街",
+              "locationId": "poi-nishiki",
+              "lat": 35.0050,
+              "lng": 135.7649,
+              "summary": "喺有蓋拱廊行街、食熱湯烏冬或蕎麥麵同買京都手信，唔受天雨影響。",
+              "foodNotes": "保持一正餐（約 ¥1,000–1,500）加一款小食預算，留意市場部分店舖標價。"
+            },
+            {
+              "id": "d2-r3",
+              "timeWindow": "16:00–19:30",
+              "timezone": "JST",
+              "title": "阪急京都河原町／烏丸直返大阪",
+              "category": "transit",
+              "locationName": "京都河原町 → 大阪梅田",
+              "locationId": "poi-kawaramachi",
+              "lat": 35.0038,
+              "lng": 135.7693,
+              "summary": "直接搭阪急電鐵返大阪梅田，晚餐可於大阪王將解決。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": 3,
+      "date": "2026-12-02",
+      "displayDate": "12/2（三）",
+      "title": "神戶六甲登山車・新世界炸串",
+      "region": "大阪 → 阪急六甲 → 六甲山 (737m)",
+      "themeColor": "#8C3B2B",
+      "weatherSummary": "六甲山約 0–7°C（比市區低約 5°C）且風勢強！必須防風羽絨、冷帽、手套、頸巾、防滑鞋",
+      "swappableWithDay": 5,
+      "swapHint": "如 12/2 山上大霧或 Cable 停駛，可一鍵同 12/4 大阪日對調",
+      "defaultRouteCoordinates": [
+        [34.6542, 135.4932],
+        [34.7038, 135.4970],
+        [34.7197, 135.2344],
+        [34.7483, 135.2328],
+        [34.7601, 135.2422],
+        [34.7652, 135.2470],
+        [34.6522, 135.5063]
+      ],
+      "defaultEvents": [
+        {
+          "id": "d3-e1",
+          "timeWindow": "08:15–10:15",
+          "timezone": "JST",
+          "title": "JR 今宮 → 阪急大阪梅田 → 阪急六甲 → 巴士 16 號",
+          "category": "transit",
+          "locationName": "阪急六甲站 → 六甲 Cable 下站",
+          "locationId": "poi-hankyu-rokko",
+          "lat": 34.7197,
+          "lng": 135.2344,
+          "summary": "JR 今宮往大阪站步行轉阪急大阪梅田，揀有停「六甲」嘅列車。到站後去南側搭神戶市巴士 16 號到總站「六甲 Cable 下」（約 14 分鐘）。",
+          "foodNotes": "去程經大阪站時先買好飯糰、三文治同熱飲帶上山（預 ¥600–900）；「はなだこ」章魚燒留到回程先食，唔好為排隊延誤上山。",
+          "warning": "2026 年阪急六甲／摩耶休閒套票只有效至 11/30，今日 12/2 不能使用，請逐程拍卡／購票！"
+        },
+        {
+          "id": "d3-e2",
+          "timeWindow": "10:15–14:30",
+          "timezone": "JST",
+          "title": "六甲 Cable 登山車上山・山上散步午餐",
+          "category": "sightseeing",
+          "locationName": "六甲 Cable 下 → 六甲山上站 (737m)",
+          "locationId": "poi-rokko-sanjo",
+          "lat": 34.7601,
+          "lng": 135.2422,
+          "summary": "搭唯一必搭嘅特色車「六甲 Cable」（斜坡鐵軌 1.7km，約 10 分鐘上到海拔 737 米，非最高峰）。只搭登山車買成人來回票 ¥1,550（單程 ¥800）。",
+          "tips": [
+            "未核實官網可預先劃指定窗位，唔好當成保證有窗位。",
+            "天晴能見度好先考慮加山上巴士 1 號去 Garden Terrace（若確定搭先比較 ¥2,300 東六甲一日套票，留意該套票唔包山腳 16 號巴士）。"
+          ],
+          "estimatedCostJpy": "Cable 來回 ¥1,550 + 午餐 ¥600–900"
+        },
+        {
+          "id": "d3-e3",
+          "timeWindow": "14:30–17:30",
+          "timezone": "JST",
+          "title": "15:30 前原路落山返回大阪",
+          "category": "transit",
+          "locationName": "六甲山上站 → 16 號巴士 → 阪急六甲 → 大阪",
+          "locationId": "poi-rokko-cable-shita",
+          "lat": 34.7483,
+          "lng": 135.2328,
+          "summary": "目標 15:30 前返到六甲山上站候車，搭同一條 Cable 落山，以免摸黑落山，原路經 16 號巴士及阪急返大阪。",
+          "estimatedCostJpy": "六甲全日交通總預算約 ¥3,000–3,400"
+        },
+        {
+          "id": "d3-e4",
+          "timeWindow": "18:00–20:30",
+          "timezone": "JST",
+          "title": "新世界「串炸達摩」晚餐",
+          "category": "food",
+          "locationName": "新世界・串炸達摩",
+          "locationId": "poi-shinsekai",
+          "lat": 34.6522,
+          "lng": 135.5063,
+          "summary": "今趟行程最值得留肚嘅一餐！一個人推薦點「Janjan 套餐」（9 串＋味噌燉牛筋，參考價 ¥1,760，飲品另計）。",
+          "foodNotes": "如果回程喺梅田已經食咗「はなだこ」章魚燒，就唔使再加大炸串套餐。",
+          "estimatedCostJpy": "約 ¥1,760 起"
+        }
+      ],
+      "alternates": [
+        {
+          "id": "d3-alt-kurama",
+          "label": "探索替代路線：鞍馬至貴船森林健行（3.9km）",
+          "badge": "早期規劃替代",
+          "description": "保留自早期規劃嘅「觀景列車＋登山纜車＋森林穿越」方案：由出町柳搭叡山電車入鞍馬，穿過木之根道落貴船。",
+          "routeCoordinates": [
+            [34.6542, 135.4932],
+            [35.0297, 135.7723],
+            [35.1112, 135.7717],
+            [35.1181, 135.7708],
+            [35.1205, 135.7675],
+            [35.1216, 135.7630],
+            [35.1072, 135.7615]
+          ],
+          "events": [
+            {
+              "id": "d3-k1",
+              "timeWindow": "08:00–10:00",
+              "timezone": "JST",
+              "title": "直奔京都出町柳・搭叡山電車「KIRARA」入鞍馬",
+              "category": "transit",
+              "locationName": "出町柳 → 鞍馬站",
+              "locationId": "poi-kurama",
+              "lat": 35.1112,
+              "lng": 135.7717,
+              "summary": "直接以「出町柳」作導航目的地，唔使特登先去 JR 京都站。轉乘叡山電車鞍馬線大窗觀景車「KIRARA」（如錯過就搭下一班普通車）。"
+            },
+            {
+              "id": "d3-k2",
+              "timeWindow": "10:00–13:30",
+              "timezone": "JST",
+              "title": "鞍馬寺登山纜車 → 木之根道 → 貴船神社",
+              "category": "sightseeing",
+              "locationName": "鞍馬寺 → 木之根道 → 貴船神社",
+              "locationId": "poi-kibune",
+              "lat": 35.1216,
+              "lng": 135.7630,
+              "summary": "可搭一小段鞍馬寺登山纜車上多寶塔站，步行 10 分鐘到本殿，再經外露樹根及樓梯山徑「木之根道」穿林落貴船神社（全程約 3.9km、2–3 小時）。",
+              "warning": "此路線係山徑唔係平路散步！如落大雨、路面結冰或山道封閉，切勿勉強穿越。"
+            },
+            {
+              "id": "d3-k3",
+              "timeWindow": "13:30–18:00",
+              "timezone": "JST",
+              "title": "貴船口站搭車返大阪（可選日歸浴場）",
+              "category": "transit",
+              "locationName": "貴船口站 → 出町柳 → 大阪",
+              "locationId": "poi-hotel",
+              "lat": 35.1072,
+              "lng": 135.7615,
+              "summary": "唔走回頭路，由貴船口站搭叡山電車落出町柳轉京阪電車返大阪，行完山可選大阪市內日歸浴場放鬆。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": 4,
+      "date": "2026-12-03",
+      "displayDate": "12/3（四）",
+      "title": "和歌山城輕鬆散步",
+      "region": "新今宮 → 南海和歌山市 → 和歌山城",
+      "themeColor": "#2C5E8A",
+      "weatherSummary": "和歌山日間多晴約 7–13°C，海風或略涼",
+      "defaultRouteCoordinates": [
+        [34.6501, 135.5008],
+        [34.2361, 135.1667],
+        [34.2276, 135.1715],
+        [34.6501, 135.5008]
+      ],
+      "defaultEvents": [
+        {
+          "id": "d4-e1",
+          "timeWindow": "08:30–10:15",
+          "timezone": "JST",
+          "title": "南海新今宮 → 南海和歌山市站",
+          "category": "transit",
+          "locationName": "南海新今宮 (NK03) → 和歌山市站",
+          "locationId": "poi-wakayamashi",
+          "lat": 34.2361,
+          "lng": 135.1667,
+          "summary": "由南海新今宮站乘搭南海本線特急／急行往「和歌山市站」。",
+          "warning": "分清楚「南海和歌山市站」同「JR 和歌山站」係兩個唔同位置嘅車站！",
+          "estimatedCostJpy": "市區版交通預留 ¥2,500–3,700（來回）",
+          "tips": [
+            "臨出發前可比較南海官方 Wakayama Sightseeing Digital Ticket 同逐程車費價錢。"
+          ]
+        },
+        {
+          "id": "d4-e2",
+          "timeWindow": "10:15–15:30",
+          "timezone": "JST",
+          "title": "和歌山城一帶散步・城周邊午餐",
+          "category": "sightseeing",
+          "locationName": "和歌山城",
+          "locationId": "poi-wakayama-castle",
+          "lat": 34.2276,
+          "lng": 135.1715,
+          "summary": "預設為輕鬆城景散步日，慢慢行和歌山城及公園一帶，唔硬塞偏遠嘅黑潮市場。",
+          "estimatedCostJpy": "入場預算連清水寺合計預 ¥1,000–1,500",
+          "foodNotes": "於和歌山城周邊或和歌山市內輕鬆食午餐（預 ¥800–1,200）。"
+        },
+        {
+          "id": "d4-e3",
+          "timeWindow": "15:30–18:00",
+          "timezone": "JST",
+          "title": "南海返新今宮・大阪自由晚間",
+          "category": "transit",
+          "locationName": "和歌山市站 → 南海新今宮",
+          "locationId": "poi-shin-imamiya",
+          "lat": 34.6501,
+          "lng": 135.5008,
+          "summary": "搭南海本線返回新今宮，步行回酒店或於附近食晚餐及超市（食之藏／玉出）買宵夜水果。"
+        }
+      ],
+      "alternates": [
+        {
+          "id": "d4-alt-kishi",
+          "label": "鄉郊鐵路替代：JR 和歌山 → 貴志川線貓電車",
+          "badge": "鐵路體驗替代",
+          "description": "若更想體驗鄉郊地方鐵路，改經天王寺搭 JR 往「JR 和歌山站」，轉乘和歌山電鐵貴志川線（14.3 km，單程約 30 分鐘）。",
+          "routeCoordinates": [
+            [34.6542, 135.4932],
+            [34.2323, 135.1917],
+            [34.2094, 135.3125]
+          ],
+          "events": [
+            {
+              "id": "d4-a1",
+              "timeWindow": "08:30–10:15",
+              "timezone": "JST",
+              "title": "今宮 → 天王寺轉 JR 往「JR 和歌山站」",
+              "category": "transit",
+              "locationName": "JR 和歌山站",
+              "locationId": "poi-jr-wakayama-kishi",
+              "lat": 34.2323,
+              "lng": 135.1917,
+              "summary": "由酒店經 JR 今宮往天王寺站，轉乘 JR 阪和線至 JR 和歌山站。",
+              "warning": "此路線改用 JR 和歌山站，南海 Wakayama Sightseeing 套票唔包貴志川線！"
+            },
+            {
+              "id": "d4-a2",
+              "timeWindow": "10:15–15:00",
+              "timezone": "JST",
+              "title": "貴志川線（伊太祈曽／貴志）原線往返",
+              "category": "sightseeing",
+              "locationName": "貴志站 (Kishi)",
+              "locationId": "poi-jr-wakayama-kishi",
+              "lat": 34.2094,
+              "lng": 135.3125,
+              "summary": "全線 14.3 公里、單程約 30 分鐘嘅鄉郊鐵路（非登山車）。如果特登想搭貓主題車，記得提前查當日車輛運用時刻表。",
+              "estimatedCostJpy": "交通上限預留約 ¥3,700（含 JR＋貴志川線）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": 5,
+      "date": "2026-12-04",
+      "displayDate": "12/4（五）",
+      "title": "大阪市區美食・手信・緩衝日",
+      "region": "黑門市場 → 難波 → 道頓堀・心齋橋",
+      "themeColor": "#C83E2B",
+      "weatherSummary": "大阪市區約 5–12°C；作為 12/2 六甲山之天氣緩衝日",
+      "swappableWithDay": 3,
+      "swapHint": "如果 12/2 六甲山大霧而今日放晴，可一鍵同 12/2 對調行程",
+      "defaultRouteCoordinates": [
+        [34.6558, 135.4979],
+        [34.6653, 135.5067],
+        [34.6687, 135.5013],
+        [34.6751, 135.5004]
+      ],
+      "defaultEvents": [
+        {
+          "id": "d5-e1",
+          "timeWindow": "09:30–11:30",
+          "timezone": "JST",
+          "title": "黑門市場試小食",
+          "category": "food",
+          "locationName": "黑門市場",
+          "locationId": "poi-kuromon",
+          "lat": 34.6653,
+          "lng": 135.5067,
+          "summary": "早上於黑門市場逛逛，當作試一樣小食嘅地方，唔好靠逐檔買餸湊成午餐。",
+          "tips": [
+            "落單前先睇清楚標價！",
+            "如前幾日未食章魚燒，可留肚去難波補食一份。"
+          ]
+        },
+        {
+          "id": "d5-e2",
+          "timeWindow": "11:30–14:30",
+          "timezone": "JST",
+          "title": "難波平食午餐・道頓堀・心齋橋",
+          "category": "food",
+          "locationName": "難波・道頓堀・心齋橋",
+          "locationId": "poi-dotonbori",
+          "lat": 34.6687,
+          "lng": 135.5013,
+          "summary": "午餐選一碗牛丼、咖喱飯或餃子炒飯（預 ¥600–1,000），之後慢行道頓堀、心齋橋及買手信。",
+          "estimatedCostJpy": "市內交通約 ¥600–1,400（兩日合共）；午餐 ¥600–1,000",
+          "warning": "JR 難波站同地鐵御堂筋線難波站唔係同一個落車點，跟想逛嘅第一個景點揀車站。"
+        },
+        {
+          "id": "d5-e3",
+          "timeWindow": "14:30–20:00",
+          "timezone": "JST",
+          "title": "下午自由選項：手信購物／日歸浴場／執行李",
+          "category": "shopping",
+          "locationName": "心齋橋・酒店附近（Daiso / 玉出 / Kohnan）",
+          "locationId": "poi-hotel",
+          "lat": 34.6751,
+          "lng": 135.5004,
+          "summary": "輕鬆留喺市區掃手信、日歸浸浴放鬆，晚上返酒店收拾行李準備明日回程。",
+          "tips": [
+            "酒店行 3 分鐘有 Daiso、食之藏及 Kohnan，行 10 分鐘有 24 小時平價超市「玉出」。"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "id": "d5-alt-hankai",
+          "label": "下午加插街車體驗：阪堺電車 → 住吉大社",
+          "badge": "特色街車選項",
+          "description": "下午不逛街，改去天王寺站前搭大阪僅存路面電車「阪堺電車上町線」往住吉一帶，行住吉大社及睇住宅街日常通勤。",
+          "routeCoordinates": [
+            [34.6687, 135.5013],
+            [34.6462, 135.5125],
+            [34.6126, 135.4929]
+          ],
+          "events": [
+            {
+              "id": "d5-h1",
+              "timeWindow": "09:30–14:00",
+              "timezone": "JST",
+              "title": "黑門市場小食 → 難波午餐",
+              "category": "food",
+              "locationName": "黑門市場 → 難波",
+              "locationId": "poi-kuromon",
+              "lat": 34.6653,
+              "lng": 135.5067,
+              "summary": "上午維持黑門市場試小食及難波平食午餐（¥600–1,000）。"
+            },
+            {
+              "id": "d5-h2",
+              "timeWindow": "14:00–17:30",
+              "timezone": "JST",
+              "title": "天王寺站前 → 阪堺電車上町線 → 住吉大社",
+              "category": "transit",
+              "locationName": "住吉大社",
+              "locationId": "poi-sumiyoshi",
+              "lat": 34.6126,
+              "lng": 135.4929,
+              "summary": "由天王寺站前搭真正嘅路面街車去住吉站，參拜住吉大社後返難波／酒店。",
+              "tips": [
+                "玩到住吉即夠，唔使再追去堺市，避免太趕。"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": 6,
+      "date": "2026-12-05",
+      "displayDate": "12/5（六）",
+      "title": "退房寄存・機場回程",
+      "region": "酒店・新今宮 → KIX T1 → 香港 (12/6 凌晨)",
+      "themeColor": "#1B365D",
+      "weatherSummary": "大阪日間 5–12°C；留意 12/5 星期六周六鐵路班次",
+      "defaultRouteCoordinates": [
+        [34.6520, 135.4906],
+        [34.6501, 135.5008],
+        [34.4320, 135.2304]
+      ],
+      "defaultEvents": [
+        {
+          "id": "d6-e1",
+          "timeWindow": "09:00–15:15",
+          "timezone": "JST",
+          "title": "上午退房寄存行李・附近午餐及最後手信",
+          "category": "hotel",
+          "locationName": "Hotel Arashi Nambaminami No.003 / 附近商圈",
+          "locationId": "poi-hotel",
+          "lat": 34.6520,
+          "lng": 135.4906,
+          "summary": "上午辦理退房並寄存行李，午餐後只喺酒店或新今宮／難波附近活動，唔再加遠程景點。",
+          "warning": "務必事先確認酒店退房當日可否寄存行李；若不可，需預留新今宮／難波投幣儲物櫃計畫。",
+          "bookingRefId": "hotel-arashi-003"
+        },
+        {
+          "id": "d6-e2",
+          "timeWindow": "15:15–18:15",
+          "timezone": "JST",
+          "title": "取行李 → 南海新今宮 → 關西機場 T1",
+          "category": "transit",
+          "locationName": "南海新今宮 (NK03) → KIX T1",
+          "locationId": "poi-shin-imamiya",
+          "lat": 34.6501,
+          "lng": 135.5008,
+          "summary": "約 15:15 返酒店取行李，步行往南海新今宮，目標 16:15–17:00 上車、18:15 前抵達關西機場 T1。",
+          "estimatedCostJpy": "¥970（南海空港急行單程）",
+          "foodNotes": "如預計機上唔食，去機場前買定三文治或飯糰，或到 KIX T1 食簡餐（預 ¥600–1,200）。",
+          "warning": "12/5 係星期六，請查實周六班表，唔好沿用平日時間，亦唔好等到最後一班先走！",
+          "offlineMapAsset": "/assets/maps/kix-to-hotel-routes.png"
+        },
+        {
+          "id": "d6-e3",
+          "timeWindow": "21:15 → 12/6 00:55",
+          "timezone": "HKT",
+          "title": "UO863 起飛回港 → 凌晨抵達 HKG T1",
+          "category": "flight",
+          "locationName": "KIX T1 → HKG T1",
+          "locationId": "poi-kix",
+          "lat": 34.4320,
+          "lng": 135.2304,
+          "summary": "21:15 JST 由關西 T1 起飛，12/6 香港時間 00:55 降落香港國際機場 T1。",
+          "warning": "離境與返港兩段交通要分開準備：預先查好 12/6 凌晨返屋企嘅 N 線通宵機場巴士或預留的士預算。",
+          "bookingRefId": "flight-uo863"
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "summaryNote": "換算參考：¥100 ≈ HK$5（非即時匯率）。未計機票實付前，住宿＋日本當地開支小計約 HK$2,357–2,747。尚未計入已買 SIM 卡、旅遊保險、手信及香港機場交通。",
+    "items": [
+      {
+        "id": "b-hotel",
+        "category": "accommodation",
+        "label": "住宿（5 晚・Hotel Arashi）",
+        "minJpy": 0,
+        "maxJpy": 0,
+        "fixedHkd": 1310,
+        "notes": "11/30 入住、12/5 退房、1 人；截圖顯示價，以實際訂單為準。"
+      },
+      {
+        "id": "b-flight",
+        "category": "flight",
+        "label": "機票顯示價（UO862＋UO863）",
+        "minJpy": 0,
+        "maxJpy": 0,
+        "fixedHkd": 1090,
+        "notes": "去程 HK$370＋回程 HK$720；結帳時須以連稅及行李實付總額取代。"
+      },
+      {
+        "id": "b-kix",
+        "category": "transit",
+        "label": "南海關西機場來回（新今宮）",
+        "minJpy": 1940,
+        "maxJpy": 1940,
+        "notes": "空港急行 ¥970 × 2，不加 Rapi:t 指定席。"
+      },
+      {
+        "id": "b-kyoto",
+        "category": "transit",
+        "label": "京都交通（12/1）",
+        "minJpy": 1400,
+        "maxJpy": 1800,
+        "notes": "JR 往京都、巴士基本接駁及阪急返大阪梅田，不包的士。"
+      },
+      {
+        "id": "b-rokko",
+        "category": "transit",
+        "label": "神戶六甲交通（12/2）",
+        "minJpy": 3000,
+        "maxJpy": 3400,
+        "notes": "大阪往返六甲＋神戶市巴士 16 號＋六甲 Cable 來回（約 ¥1,550）；未包山上巴士。"
+      },
+      {
+        "id": "b-wakayama",
+        "category": "transit",
+        "label": "和歌山交通（12/3）",
+        "minJpy": 2500,
+        "maxJpy": 3700,
+        "notes": "下限為南海市區版預留；上限預留改搭 JR＋貴志川線或巴士接駁。"
+      },
+      {
+        "id": "b-osaka",
+        "category": "transit",
+        "label": "大阪市內交通（12/4–12/5）",
+        "minJpy": 600,
+        "maxJpy": 1400,
+        "notes": "御堂筋線／JR 或阪堺電車；多步行可用下限。"
+      },
+      {
+        "id": "b-admission",
+        "category": "admission",
+        "label": "基本景點入場費",
+        "minJpy": 1000,
+        "maxJpy": 1500,
+        "notes": "清水寺（參考 ¥500）及和歌山城等；不包另選展館、浴場或觀景設施。"
+      },
+      {
+        "id": "b-food",
+        "category": "food",
+        "label": "6 日餐飲預算（平食方案）",
+        "minJpy": 10500,
+        "maxJpy": 15000,
+        "notes": "便利店早餐/飯糰、京都鯡魚蕎麥麵、六甲帶午餐、留一餐預算畀新世界炸串（約 ¥1,760 起）。"
+      }
+    ],
+    "passRecommendations": [
+      {
+        "id": "pass-payg",
+        "name": "逐程付費（ICOCA / 拍卡）＋ 六甲 Cable 來回票",
+        "priceInfo": "Cable 來回約 ¥1,550｜全程日本交通約 ¥9,440–12,240",
+        "verdict": "recommended",
+        "verdictLabel": "強烈建議（預設方案）",
+        "reason": "行程分散於唔同日子並混用南海、JR、阪急與巴士，逐程付費最平最靈活，唔會為回本而逼自己改路線。"
+      },
+      {
+        "id": "pass-east-rokko",
+        "name": "東六甲一日套票",
+        "priceInfo": "¥2,300（比只買 Cable 來回貴 ¥750 / 約 HK$38）",
+        "verdict": "conditional",
+        "verdictLabel": "天晴加去 Garden Terrace 先買",
+        "reason": "包六甲 Cable 來回＋東六甲方向 1 號山上巴士；注意唔包山腳阪急六甲站搭嘅 16 號巴士。"
+      },
+      {
+        "id": "pass-wakayama-digital",
+        "name": "南海 Wakayama Sightseeing Digital Ticket",
+        "priceInfo": "臨出發對比南海官方價與逐程價",
+        "verdict": "conditional",
+        "verdictLabel": "臨出發再格價",
+        "reason": "只有定案係「南海來回＋和歌山市內搭多程巴士」先值得格價；若改經 JR 和歌山站搭貴志川線就唔適用。"
+      },
+      {
+        "id": "pass-hankyu-rokko",
+        "name": "阪急版六甲・摩耶休閒套票",
+        "priceInfo": "¥3,500",
+        "verdict": "skip",
+        "verdictLabel": "不適用（已過期）",
+        "reason": "官方列明 2026 年版本只有效至 2026/11/30，12/2 及 12/4 均不能使用！"
+      },
+      {
+        "id": "pass-kansai-lite",
+        "name": "關西鐵路卡 LITE 2 日（Klook/KKday）",
+        "priceInfo": "約 HK$233–259+",
+        "verdict": "skip",
+        "verdictLabel": "唔買",
+        "reason": "唔包 JR，且你嘅機場來回同京都、六甲分散喺唔同日，逐程付費（約 HK$167–187）仲平過買卡。"
+      },
+      {
+        "id": "pass-amazing-osaka",
+        "name": "Osaka Amazing Pass（大阪周遊卡）",
+        "priceInfo": "2 日約 HK$227",
+        "verdict": "skip",
+        "verdictLabel": "唔買",
+        "reason": "大阪日以市場、食嘢及逛街為主，缺乏一組高價收費景點去抵銷票價。"
+      }
+    ]
+  },
+  "weather": [
+    {
+      "id": "w-osaka-kobe",
+      "region": "大阪／神戶市區",
+      "tempRange": "約 5–12°C",
+      "conditions": "12 月初乾燥多晴、日夜溫差大；電車及室內暖氣極足。",
+      "clothingAdvice": "採用「洋蔥式穿法」：發熱底衫／長袖 ＋ 針織或抓絨中層 ＋ 防風外套或輕羽絨；配長褲及好行波鞋。"
+    },
+    {
+      "id": "w-kyoto",
+      "region": "京都市區",
+      "tempRange": "約 3–12°C",
+      "conditions": "盆地地形早晚體感明顯比大阪凍，偶有陣雨。",
+      "clothingAdvice": "清早行清水寺及傍晚行鴨川需加頸巾；隨身帶輕便摺傘應付陣雨。"
+    },
+    {
+      "id": "w-rokko",
+      "region": "神戶六甲山",
+      "elevation": "海拔 737m",
+      "tempRange": "約 0–7°C",
+      "conditions": "比神戶市區低約 5°C，山上風勢強、體感溫度顯著偏低。",
+      "clothingAdvice": "必備防風保暖外套（羽絨或防風殼配保暖中層）、冷帽、手套、頸巾、厚襪及防滑鞋；強烈建議帶暖包。"
+    }
+  ],
+  "checklists": [
+    {
+      "id": "c-pre-1",
+      "group": "pretrip",
+      "text": "鎖定機票實付訂單（11/30 去 UO862、12/5 返 UO863）",
+      "detail": "核對連稅及行李實付金額，截圖報價不等於已出票。",
+      "priority": "high"
+    },
+    {
+      "id": "c-pre-2",
+      "group": "pretrip",
+      "text": "確認 Hotel Arashi 5 晚訂單及「過午夜入住」保留房間",
+      "detail": "去程若搭 23:55 尾班車約 00:50 先到酒店，務必發訊息確認 11/30 訂單保留至凌晨。",
+      "priority": "high"
+    },
+    {
+      "id": "c-pre-3",
+      "group": "pretrip",
+      "text": "向酒店確認 12/5 退房後可否寄存行李至 15:15",
+      "detail": "如酒店不提供寄存，須改用新今宮或難波站儲物櫃。",
+      "priority": "high"
+    },
+    {
+      "id": "c-pre-4",
+      "group": "pretrip",
+      "text": "檢查香港特區護照有效期（一般免簽 90 日）",
+      "detail": "如持其他護照需另行核對簽證要求。"
+    },
+    {
+      "id": "c-pre-5",
+      "group": "pretrip",
+      "text": "填妥日本官方 Visit Japan Web 並截圖入境/海關 QR Code",
+      "detail": "離線保存 QR Code，機場排隊時毋須即時上網。",
+      "priority": "high"
+    },
+    {
+      "id": "c-pre-6",
+      "group": "pretrip",
+      "text": "確認已買日本 SIM 卡啟用方法及設定步驟",
+      "detail": "已購買，毋須再買；抵關西 T1 後即時插卡測試。",
+      "defaultChecked": true
+    },
+    {
+      "id": "c-pre-7",
+      "group": "pretrip",
+      "text": "分清平日「JR 今宮西口」同機場「南海新今宮」",
+      "detail": "離線保存酒店定位及兩張步行路線圖（已內置於本 App 地圖頁）。"
+    },
+    {
+      "id": "c-pre-8",
+      "group": "pretrip",
+      "text": "購買旅遊保險及預備適量日圓現金（約 HK$1,500 等值較安心）",
+      "detail": "小食攤檔、廟宇入場及部分巴士或需要現金。"
+    },
+    {
+      "id": "c-pack-1",
+      "group": "packing",
+      "text": "發熱內衣／長袖底衫 3–4 件",
+      "detail": "方便洋蔥式穿法，入暖氣室內唔會過熱。"
+    },
+    {
+      "id": "c-pack-2",
+      "group": "packing",
+      "text": "針織衫或抓絨衣（Fleece）1–2 件",
+      "detail": "中層保暖用。"
+    },
+    {
+      "id": "c-pack-3",
+      "group": "packing",
+      "text": "防風保暖外套／輕羽絨 1 件",
+      "detail": "六甲山吹風必備防風外層。",
+      "priority": "high"
+    },
+    {
+      "id": "c-pack-4",
+      "group": "packing",
+      "text": "長褲 2 條（可加保暖打底褲）＋ 厚襪 4–5 對",
+      "detail": "六甲日及清晨京都建議內搭打底褲。"
+    },
+    {
+      "id": "c-pack-5",
+      "group": "packing",
+      "text": "冷帽、頸巾、手套、暖包數個",
+      "detail": "六甲山（0–7°C）及清晨清水寺最實用。",
+      "priority": "high"
+    },
+    {
+      "id": "c-pack-6",
+      "group": "packing",
+      "text": "防滑好行波鞋／輕行山鞋",
+      "detail": "三年坂斜坡及六甲山路必備防滑鞋底。"
+    },
+    {
+      "id": "c-pack-7",
+      "group": "packing",
+      "text": "輕便摺傘、保濕潤唇膏及護手霜",
+      "detail": "日本 12 月室內暖氣乾燥，京都亦偶有陣雨。"
+    },
+    {
+      "id": "c-dep-1",
+      "group": "departure",
+      "text": "12/1 晚及 12/2 早檢查六甲山能見度、風速及 Cable 營運狀態",
+      "detail": "如大霧或停駛，立即同 12/4 大阪日對調。",
+      "priority": "high"
+    },
+    {
+      "id": "c-dep-2",
+      "group": "departure",
+      "text": "12/5 按「星期六班表」查實南海新今宮往關西機場班次",
+      "detail": "目標 16:15–17:00 上車，18:15 前到 KIX T1。",
+      "priority": "high"
+    },
+    {
+      "id": "c-dep-3",
+      "group": "departure",
+      "text": "預早查定 12/6 凌晨 00:55 抵港後返屋企嘅通宵巴士或的士安排",
+      "detail": "12/6 凌晨抵 HKG T1，機場快線及日間巴士已收車。"
+    }
+  ],
+  "emergencyContacts": [
+    {
+      "id": "em-police",
+      "label": "日本報警（警察）",
+      "sublabel": "Police Emergency (Japan)",
+      "phone": "110",
+      "hours": "24 小時（支援多語言翻譯接線）",
+      "category": "emergency"
+    },
+    {
+      "id": "em-ambulance",
+      "label": "日本火警・救護車",
+      "sublabel": "Fire & Ambulance (Japan)",
+      "phone": "119",
+      "hours": "24 小時",
+      "category": "emergency"
+    },
+    {
+      "id": "em-jnto",
+      "label": "JNTO 日本觀光局 24 小時旅客熱線",
+      "sublabel": "Japan Visitor Hotline（中文／粵語／英語）",
+      "phone": "050-3816-2787",
+      "hours": "24 小時全年無休",
+      "category": "travel",
+      "notes": "可協助旅遊諮詢、突發意外或醫療翻譯。"
+    },
+    {
+      "id": "em-hk-imm",
+      "label": "香港入境處「協助在外香港居民小組」",
+      "sublabel": "HK Immigration 24h Hotline",
+      "phone": "+852 1868",
+      "hours": "24 小時",
+      "category": "emergency",
+      "notes": "遺失護照或緊急求助。"
+    },
+    {
+      "id": "em-kix",
+      "label": "關西國際機場 (KIX) 旅客查詢",
+      "sublabel": "Kansai International Airport Info",
+      "phone": "+81-72-455-2500",
+      "hours": "24 小時",
+      "category": "travel"
+    },
+    {
+      "id": "em-hkexpress",
+      "label": "HK Express 客戶服務熱線",
+      "sublabel": "UO862 / UO863 航班查詢",
+      "phone": "+852 3902 0288",
+      "hours": "請留意官方客服時段或於 App 聯絡",
+      "category": "airline"
+    }
+  ],
+  "offlineAssets": [
+    {
+      "id": "asset-kix",
+      "title": "關西機場 → 酒店三條路線圖",
+      "subtitle": "南海電鐵經難波轉大國町／經新今宮直行或轉 JR",
+      "type": "image",
+      "path": "/assets/maps/kix-to-hotel-routes.png"
+    },
+    {
+      "id": "asset-imamiya",
+      "title": "JR 今宮站（西出口）→ 酒店步行圖",
+      "subtitle": "步行約 3 分鐘（350 米）｜日常出發首選",
+      "type": "image",
+      "path": "/assets/maps/imamiya-west-to-hotel.png"
+    },
+    {
+      "id": "asset-daikokucho",
+      "title": "地鐵大國町站（5 號出口）→ 酒店步行圖",
+      "subtitle": "步行約 10 分鐘（700 米）或的士約 4 分鐘",
+      "type": "image",
+      "path": "/assets/maps/daikokucho-to-hotel.png"
+    },
+    {
+      "id": "asset-rail-net",
+      "title": "今宮站周邊 JR 鐵路網示意圖",
+      "subtitle": "大阪環狀線・關西機場・京都・和歌山方向",
+      "type": "image",
+      "path": "/assets/maps/imamiya-rail-network.png"
+    },
+    {
+      "id": "asset-easy-map",
+      "title": "關西觀光交通總覽圖",
+      "subtitle": "京都・神戶・奈良・USJ・難波・KIX 參考車程",
+      "type": "image",
+      "path": "/assets/maps/kansai-easy-railway-map.png"
+    },
+    {
+      "id": "asset-poster-pdf",
+      "title": "一頁精華海報（PDF）",
+      "subtitle": "A4 濃縮行程・預算・天氣・速查圖",
+      "type": "pdf",
+      "path": "/assets/docs/kansai-1page-poster.pdf"
+    },
+    {
+      "id": "asset-concise-pdf",
+      "title": "關西自由行精簡指南（3 頁 PDF）",
+      "subtitle": "精簡行程表＋預算結論＋交通參考圖",
+      "type": "pdf",
+      "path": "/assets/docs/kansai-concise-guide.pdf"
+    },
+    {
+      "id": "asset-full-pdf",
+      "title": "關西自由行完整規劃報告（7 頁 PDF）",
+      "subtitle": "含房型平面圖、客室設備、完整評估與交通圖",
+      "type": "pdf",
+      "path": "/assets/docs/kansai-full-report.pdf"
+    }
+  ]
+}
