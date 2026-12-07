@@ -238,6 +238,92 @@ export const BookingsView: React.FC<BookingsViewProps> = ({
                   <div className="space-y-2.5 bg-[#F8FAFC] border border-[#CBD5E1] rounded-xl p-3 text-xs">
                     <div className="grid grid-cols-2 gap-2">
                       <label className="space-y-1">
+                        <span className="font-bold text-[#334155] block">航空公司</span>
+                        <input
+                          type="text"
+                          value={f.airline}
+                          onChange={(e) => onUpdateFlight(f.id, { airline: e.target.value })}
+                          placeholder="例如：HK Express (香港快運)"
+                          className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
+                        />
+                      </label>
+                      <label className="space-y-1">
+                        <span className="font-bold text-[#334155] block">航班編號</span>
+                        <input
+                          type="text"
+                          value={f.flightNumber}
+                          onChange={(e) =>
+                            onUpdateFlight(f.id, { flightNumber: e.target.value.toUpperCase() })
+                          }
+                          placeholder="例如：UO862"
+                          className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white font-mono"
+                        />
+                      </label>
+                    </div>
+                    <div className="grid grid-cols-2 gap-2">
+                      <label className="space-y-1">
+                        <span className="font-bold text-[#334155] block">出發機場</span>
+                        <input
+                          type="text"
+                          value={f.departAirport}
+                          onChange={(e) => onUpdateFlight(f.id, { departAirport: e.target.value })}
+                          placeholder="例如：香港國際機場 (HKG)"
+                          className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
+                        />
+                      </label>
+                      <label className="space-y-1">
+                        <span className="font-bold text-[#334155] block">出發航廈 / 時間</span>
+                        <div className="flex gap-1">
+                          <input
+                            type="text"
+                            value={f.departTerminal}
+                            onChange={(e) => onUpdateFlight(f.id, { departTerminal: e.target.value })}
+                            placeholder="T2"
+                            className="w-12 px-2 py-1.5 rounded-lg border border-[#CBD5E1] bg-white text-center"
+                          />
+                          <input
+                            type="text"
+                            value={f.departTime}
+                            onChange={(e) => onUpdateFlight(f.id, { departTime: e.target.value })}
+                            placeholder="2026-11-30 15:45"
+                            className="flex-1 min-w-0 px-2 py-1.5 rounded-lg border border-[#CBD5E1] bg-white font-mono"
+                          />
+                        </div>
+                      </label>
+                    </div>
+                    <div className="grid grid-cols-2 gap-2">
+                      <label className="space-y-1">
+                        <span className="font-bold text-[#334155] block">抵達機場</span>
+                        <input
+                          type="text"
+                          value={f.arriveAirport}
+                          onChange={(e) => onUpdateFlight(f.id, { arriveAirport: e.target.value })}
+                          placeholder="例如：關西國際機場 (KIX)"
+                          className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
+                        />
+                      </label>
+                      <label className="space-y-1">
+                        <span className="font-bold text-[#334155] block">抵達航廈 / 時間</span>
+                        <div className="flex gap-1">
+                          <input
+                            type="text"
+                            value={f.arriveTerminal}
+                            onChange={(e) => onUpdateFlight(f.id, { arriveTerminal: e.target.value })}
+                            placeholder="T1"
+                            className="w-12 px-2 py-1.5 rounded-lg border border-[#CBD5E1] bg-white text-center"
+                          />
+                          <input
+                            type="text"
+                            value={f.arriveTime}
+                            onChange={(e) => onUpdateFlight(f.id, { arriveTime: e.target.value })}
+                            placeholder="2026-11-30 20:20"
+                            className="flex-1 min-w-0 px-2 py-1.5 rounded-lg border border-[#CBD5E1] bg-white font-mono"
+                          />
+                        </div>
+                      </label>
+                    </div>
+                    <div className="grid grid-cols-2 gap-2">
+                      <label className="space-y-1">
                         <span className="font-bold text-[#334155] block">PNR 訂位代號</span>
                         <input
                           type="text"
@@ -301,6 +387,7 @@ export const BookingsView: React.FC<BookingsViewProps> = ({
                           onChange={(e) =>
                             onUpdateFlight(f.id, { baggageAllowance: e.target.value })
                           }
+                          placeholder="例如：20kg 寄艙 + 7kg 手提"
                           className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
                         />
                       </label>
@@ -310,10 +397,21 @@ export const BookingsView: React.FC<BookingsViewProps> = ({
                           type="text"
                           value={f.seat}
                           onChange={(e) => onUpdateFlight(f.id, { seat: e.target.value })}
+                          placeholder="例如：12A"
                           className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
                         />
                       </label>
                     </div>
+                    <label className="space-y-1 block">
+                      <span className="font-bold text-[#334155] block">訂單來源 / API</span>
+                      <input
+                        type="text"
+                        value={f.apiSource}
+                        onChange={(e) => onUpdateFlight(f.id, { apiSource: e.target.value })}
+                        placeholder="例如：HK Express API / 官網訂單"
+                        className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
+                      />
+                    </label>
                   </div>
                 )}
 
@@ -429,11 +527,94 @@ export const BookingsView: React.FC<BookingsViewProps> = ({
               <div className="space-y-2.5 bg-[#F8FAFC] border border-[#CBD5E1] rounded-xl p-3 text-xs">
                 <div className="grid grid-cols-2 gap-2">
                   <label className="space-y-1">
+                    <span className="font-bold text-[#334155] block">酒店 / 住宿名稱</span>
+                    <input
+                      type="text"
+                      value={hotel.name}
+                      onChange={(e) => onUpdateHotel({ name: e.target.value })}
+                      placeholder="例如：Hotel Arashi Nambaminami No.003"
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
+                    />
+                  </label>
+                  <label className="space-y-1">
+                    <span className="font-bold text-[#334155] block">日文名稱（可選）</span>
+                    <input
+                      type="text"
+                      value={hotel.nameJp}
+                      onChange={(e) => onUpdateHotel({ nameJp: e.target.value })}
+                      placeholder="例如：ホテル嵐 難波南 No.003"
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
+                    />
+                  </label>
+                </div>
+                <div className="grid grid-cols-2 gap-2">
+                  <label className="space-y-1">
+                    <span className="font-bold text-[#334155] block">入住日期</span>
+                    <input
+                      type="date"
+                      value={hotel.checkInDate}
+                      onChange={(e) => onUpdateHotel({ checkInDate: e.target.value })}
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
+                    />
+                  </label>
+                  <label className="space-y-1">
+                    <span className="font-bold text-[#334155] block">退房日期</span>
+                    <input
+                      type="date"
+                      value={hotel.checkOutDate}
+                      onChange={(e) => onUpdateHotel({ checkOutDate: e.target.value })}
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
+                    />
+                  </label>
+                </div>
+                <label className="space-y-1 block">
+                  <span className="font-bold text-[#334155] block">完整地址（同步顯示於地圖與緊急卡）</span>
+                  <input
+                    type="text"
+                    value={hotel.addressDisplay}
+                    onChange={(e) => onUpdateHotel({ addressDisplay: e.target.value })}
+                    placeholder="例如：大阪市西成區北開 1-3-18"
+                    className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
+                  />
+                </label>
+                <div className="grid grid-cols-2 gap-2">
+                  <label className="space-y-1">
+                    <span className="font-bold text-[#334155] block">地圖緯度 (Lat)</span>
+                    <input
+                      type="number"
+                      step="0.0001"
+                      value={hotel.lat}
+                      onChange={(e) => {
+                        const v = parseFloat(e.target.value);
+                        if (Number.isFinite(v)) onUpdateHotel({ lat: v });
+                      }}
+                      placeholder="34.6520"
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white font-mono"
+                    />
+                  </label>
+                  <label className="space-y-1">
+                    <span className="font-bold text-[#334155] block">地圖經度 (Lng)</span>
+                    <input
+                      type="number"
+                      step="0.0001"
+                      value={hotel.lng}
+                      onChange={(e) => {
+                        const v = parseFloat(e.target.value);
+                        if (Number.isFinite(v)) onUpdateHotel({ lng: v });
+                      }}
+                      placeholder="135.4906"
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white font-mono"
+                    />
+                  </label>
+                </div>
+                <div className="grid grid-cols-2 gap-2">
+                  <label className="space-y-1">
                     <span className="font-bold text-[#334155] block">訂房來源平台</span>
                     <input
                       type="text"
                       value={hotel.sourcePlatform}
                       onChange={(e) => onUpdateHotel({ sourcePlatform: e.target.value })}
+                      placeholder="Airbnb / Trip.com / Agoda"
                       className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
                     />
                   </label>
@@ -468,6 +649,7 @@ export const BookingsView: React.FC<BookingsViewProps> = ({
                       type="text"
                       value={hotel.listingId}
                       onChange={(e) => onUpdateHotel({ listingId: e.target.value })}
+                      placeholder="例如：1503359718888878626"
                       className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white font-mono"
                     />
                   </label>
@@ -498,6 +680,16 @@ export const BookingsView: React.FC<BookingsViewProps> = ({
                     />
                   </label>
                 </div>
+                <label className="space-y-1 block">
+                  <span className="font-bold text-[#334155] block">房型備註</span>
+                  <input
+                    type="text"
+                    value={hotel.roomSpec}
+                    onChange={(e) => onUpdateHotel({ roomSpec: e.target.value })}
+                    placeholder="例如：約 27 平方米・兩張單人床"
+                    className="w-full px-2.5 py-1.5 rounded-lg border border-[#CBD5E1] bg-white"
+                  />
+                </label>
               </div>
             )}
 
