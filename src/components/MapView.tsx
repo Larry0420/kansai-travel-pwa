@@ -230,7 +230,9 @@ export const MapView: React.FC<MapViewProps> = ({
   const markersByIdRef = useRef<Record<string, maplibregl.Marker>>({});
 
   const [mapReady, setMapReady] = useState(false);
-  const [styleKey, setStyleKey] = useState<MapStyleKey>('offlineLight');
+  const [styleKey, setStyleKey] = useState<MapStyleKey>(() =>
+    isOnline ? 'liberty' : 'offlineLight'
+  );
   const [showAllPois, setShowAllPois] = useState(false);
   const [poiFilter, setPoiFilter] = useState<'all' | 'station' | 'sightseeing' | 'food'>('all');
   const [searchQuery, setSearchQuery] = useState('');
