@@ -4,6 +4,9 @@ import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
+  optimizeDeps: {
+    exclude: ['maplibre-gl'],
+  },
   plugins: [
     react(),
     tailwindcss(),
@@ -15,6 +18,7 @@ export default defineConfig({
         'pwa-512x512.png',
         'assets/maps/*.png',
         'assets/docs/*.pdf',
+        'map/*.pmtiles',
       ],
       manifest: {
         name: '關西自由行離線指南 2026',
@@ -47,30 +51,16 @@ export default defineConfig({
         ],
       },
       workbox: {
-        maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
-        globPatterns: ['**/*.{js,css,html,ico,png,svg,json,pdf,woff2}'],
+        maximumFileSizeToCacheInBytes: 100 * 1024 * 1024,
+        globPatterns: ['**/*.{js,css,html,ico,png,svg,json,pdf,woff2,pmtiles}'],
         runtimeCaching: [
           {
-            urlPattern: /^https:\/\/[a-c]\.tile\.openstreetmap\.org\/.*/i,
+            urlPattern: /^https:\/\/tiles\.openfreemap\.org\/.*/i,
             handler: 'CacheFirst',
             options: {
-              cacheName: 'osm-map-tiles',
+              cacheName: 'openfreemap-vector-tiles',
               expiration: {
-                maxEntries: 800,
-                maxAgeSeconds: 60 * 60 * 24 * 30,
-              },
-              cacheableResponse: {
-                statuses: [0, 200],
-              },
-            },
-          },
-          {
-            urlPattern: /^https:\/\/[a-d]\.basemaps\.cartocdn\.com\/.*/i,
-            handler: 'CacheFirst',
-            options: {
-              cacheName: 'carto-map-tiles',
-              expiration: {
-                maxEntries: 800,
+                maxEntries: 1200,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
               },
               cacheableResponse: {
