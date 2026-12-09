@@ -5,7 +5,7 @@ import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&ur
 
 maplibregl.setWorkerUrl(maplibreWorkerUrl);
 import { Protocol } from 'pmtiles';
-import { layers, namedFlavor } from '@protomaps/basemaps';
+//import { layers, namedFlavor } from '@protomaps/basemaps';
 
 import {
   MapPin,
@@ -69,7 +69,7 @@ if (!pmtilesRegistered) {
 }
 
 
-type OfflineFlavor = 'light' | 'dark' | 'white' | 'grayscale' | 'black';
+//type OfflineFlavor = 'light' | 'dark' | 'white' | 'grayscale' | 'black';
 
 function buildOfflineStyle(mode: 'light' | 'contrast'): maplibregl.StyleSpecification {
   const isContrast = mode === 'contrast';

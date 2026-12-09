@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
-  optimizeDeps: {
+    optimizeDeps: {
     exclude: ['maplibre-gl'],
   },
   plugins: [
@@ -27,6 +27,7 @@ export default defineConfig({
         theme_color: '#1B365D',
         background_color: '#F8F6F1',
         display: 'standalone',
+        // @ts-expect-error orientation is valid in W3C manifest but missing from ManifestOptions
         orientation: 'portrait-primary',
         start_url: '/',
         scope: '/',
